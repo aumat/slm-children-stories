@@ -1,0 +1,12 @@
+{
+  "tiny-1m": {
+    "grammar": 4.35,
+    "creativity": 4.75,
+    "consistency": 3.05
+  },
+  "tiny-5m": {
+    "grammar": 6.1,
+    "creativity": 5.35,
+    "consistency": 4.6
+  }
+}

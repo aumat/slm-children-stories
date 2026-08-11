@@ -1,0 +1,18 @@
+{
+  "tiny-1m": {
+    "avg_completion_length_words": 87.3,
+    "avg_repetition_rate_3gram": 0.0248,
+    "distinct_1": 0.3102,
+    "distinct_2": 0.7331,
+    "val_loss": 2.539,
+    "val_perplexity": 12.67
+  },
+  "tiny-5m": {
+    "avg_completion_length_words": 89.5,
+    "avg_repetition_rate_3gram": 0.0218,
+    "distinct_1": 0.3218,
+    "distinct_2": 0.7514,
+    "val_loss": 2.0228,
+    "val_perplexity": 7.56
+  }
+}
